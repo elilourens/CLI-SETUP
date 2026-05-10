@@ -5,7 +5,11 @@
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -c \"[console]::beep(1000,300)\""
+            "command": "afplay /System/Library/Sounds/Ping.aiff 2>/dev/null || true"
+          },
+          {
+            "type": "command",
+            "command": "powershell -c \"[console]::beep(1000,300)\" 2>/dev/null || true"
           }
         ]
       }
@@ -15,7 +19,11 @@
         "hooks": [
           {
             "type": "command",
-            "command": "powershell -c \"[console]::beep(200,500)\""
+            "command": "afplay /System/Library/Sounds/Basso.aiff 2>/dev/null || true"
+          },
+          {
+            "type": "command",
+            "command": "powershell -c \"[console]::beep(200,500)\" 2>/dev/null || true"
           }
         ]
       }
