@@ -1,0 +1,32 @@
+{
+  "hooks": {
+    "PermissionRequest": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh -c 'afplay /System/Library/Sounds/Ping.aiff' 2>nul || cd ."
+          },
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -c \"[console]::beep(1000,300)\" 2>nul || cd ."
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh -c 'afplay /System/Library/Sounds/Basso.aiff' 2>nul || cd ."
+          },
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -c \"[console]::beep(200,500)\" 2>nul || cd ."
+          }
+        ]
+      }
+    ]
+  }
+}
